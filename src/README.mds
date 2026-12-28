@@ -1,41 +1,133 @@
-doc "Awesome Name" {
+doc "Awesome Mobile App Architecture" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
-  |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | > A curated list of architectural patterns, frameworks, tools, and resources for designing scalable, maintainable, and testable mobile applications across iOS, Android, and cross-platform environments.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
+  section "Core Architectural Patterns" {
+    | Foundational patterns used in mobile application design.
     |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+    | - MVC (Model-View-Controller) — Traditional pattern separating UI, logic, and data.
+    | - MVP (Model-View-Presenter) — Separation of concerns with presenter handling logic.
+    | - MVVM (Model-View-ViewModel) — Common pattern for binding UI to state.
+    | - MVI (Model-View-Intent) — Unidirectional data flow architecture.
+    | - Clean Architecture — Layered architecture separating domain, data, and presentation.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Modern Mobile Architectures" {
+    | Framework-driven and ecosystem-specific architectural approaches.
+    |
+    | - [Android Architecture Components](https://developer.android.com/topic/architecture) — Lifecycle-aware components for Android apps.
+    | - [Jetpack Compose Architecture](https://developer.android.com/jetpack/compose/architecture) — Recommended architecture for Compose apps.
+    | - [SwiftUI Architecture](https://developer.apple.com/documentation/swiftui/) — Declarative UI with state-driven design.
+    | - [The Composable Architecture (TCA)](https://github.com/pointfreeco/swift-composable-architecture) — Predictable state management and architecture for Swift apps.
+    | - [Redux Architecture](https://redux.js.org/) — Unidirectional data flow used in cross-platform apps.
+  }
+
+  section "State Management" {
+    | Patterns and libraries for managing application state.
+    |
+    | - State containers — Centralized state management systems.
+    | - Observable patterns — Reactive updates to UI based on state changes.
+    | - Redux — Predictable state container pattern.
+    | - Bloc (Flutter) — Stream-based state management.
+    | - MobX — Reactive state management library.
+  }
+
+  section "Modularization & Scalability" {
+    | Strategies for structuring large and scalable mobile codebases.
+    |
+    | - Feature-based modularization — Splitting code by features or domains.
+    | - Layered modules — Separation of UI, domain, and data layers.
+    | - Dynamic feature modules — On-demand feature loading (Android).
+    | - Micro-app architecture — Independent modules combined into a single app.
+    | - Code sharing strategies — Shared logic across platforms.
+  }
+
+  section "Data Layer & Domain Design" {
+    | Designing robust data handling and domain logic.
+    |
+    | - Repository pattern — Abstraction layer for data sources.
+    | - Use cases / interactors — Encapsulating business logic.
+    | - Domain-driven design (DDD) — Modeling domain logic explicitly.
+    | - Data mapping — Transforming API models to domain models.
+    | - Caching strategies — Managing local and remote data consistency.
+  }
+
+  section "Navigation & Flow" {
+    | Managing screen transitions and application flow.
+    |
+    | - Navigation components — Structured navigation systems.
+    | - Coordinator pattern (iOS) — Managing navigation outside view controllers.
+    | - Navigation graphs (Android) — Declarative navigation structure.
+    | - Deep linking — Handling external entry points into the app.
+    | - State-driven navigation — UI flow based on application state.
+  }
+
+  section "Dependency Injection" {
+    | Managing dependencies and improving testability.
+    |
+    | - [Hilt](https://developer.android.com/training/dependency-injection/hilt-android) — Dependency injection for Android.
+    | - [Dagger](https://dagger.dev/) — Compile-time dependency injection framework.
+    | - [Koin](https://insert-koin.io/) — Lightweight dependency injection for Kotlin.
+    | - [Swinject](https://github.com/Swinject/Swinject) — Dependency injection framework for Swift.
+    | - Service locators — Alternative pattern for managing dependencies.
+  }
+
+  section "Offline-First & Sync" {
+    | Designing apps that work reliably with intermittent connectivity.
+    |
+    | - Offline-first architecture — Prioritizing local data before remote.
+    | - Sync strategies — Conflict resolution and data synchronization.
+    | - Event sourcing — Tracking changes as events.
+    | - Background processing — Handling updates and sync in the background.
+    | - Queue-based updates — Managing network requests and retries.
+  }
+
+  section "Testing Architecture" {
+    | Structuring applications for effective testing.
+    |
+    | - Testable architecture — Separation of concerns enabling unit testing.
+    | - Dependency injection — Enabling mock dependencies.
+    | - Unit testing — Testing business logic in isolation.
+    | - Integration testing — Testing interactions between layers.
+    | - UI testing — Validating user interface behavior.
+  }
+
+  section "Reference Implementations" {
+    | Example projects and repositories demonstrating best practices.
+    |
+    | - [Android Now in Android](https://github.com/android/nowinandroid) — Modern Android app architecture by Google.
+    | - [ios-clean-architecture](https://github.com/kudoleh/iOS-Clean-Architecture-MVVM) — Example of Clean Architecture with MVVM.
+    | - [Flutter Architecture Samples](https://github.com/brianegan/flutter_architecture_samples) — Comparison of architecture patterns in Flutter.
+    | - [TCA Examples](https://github.com/pointfreeco/swift-composable-architecture/tree/main/Examples) — Sample implementations using TCA.
+  }
+
+  section "Learning & Resources" {
+    | Educational materials and references for mobile architecture.
+    |
+    | - [Android Guide to App Architecture](https://developer.android.com/topic/architecture) — Official Android architecture guidance.
+    | - [Apple Developer Documentation](https://developer.apple.com/documentation/) — Documentation for iOS architecture patterns.
+    | - [Clean Architecture by Robert C. Martin](https://www.oreilly.com/library/view/clean-architecture-a/9780134494272/) — Foundational book on software architecture.
+    | - [Refactoring Guru](https://refactoring.guru/) — Design patterns and architecture explanations.
+    | - [Point-Free](https://www.pointfree.co/) — Advanced Swift and architecture concepts.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - [Awesome Mobile Development](https://github.com/brandonhimpfen/awesome-mobile-development) — Tools and frameworks for mobile apps.
+    | - [Awesome iOS Development](https://github.com/brandonhimpfen/awesome-ios-development) — iOS tools and resources.
+    | - [Awesome Android Development](https://github.com/brandonhimpfen/awesome-android-development) — Android tools and resources.
+    | - [Awesome Software Architecture](https://github.com/brandonhimpfen/awesome-software-architecture) — General architecture patterns and tools.
   }
 
   section "Contribute" {
@@ -45,15 +137,7 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
     | You can tune link checking behavior in `lychee.toml`.
     |
     | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
